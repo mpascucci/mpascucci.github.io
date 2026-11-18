@@ -1,0 +1,47 @@
+---
+title: "Publications"
+---
+
+**[Evolutionary signatures in deep white matter architecture: A comparative study of humans and chimpanzees](https://doi.org/10.1162/imag.a.1154)**\
+Maëlig Chauvel, Ivy Uszynski, Marco Pascucci, Yann Leprince, Bastien Herlin, Denis Rivière, Jean-François Mangin, William D. Hopkins, Cyril Poupon\
+**Imaging Neuroscience**, 2026
+
+**[Comparative analysis of the chimpanzee and human brain superficial structural connectivities](https://doi.org/10.1007/s00429-024-02823-2)**\
+Maëlig Chauvel, Marco Pascucci, Ivy Uszynski, Bastien Herlin, Jean-François Mangin, William D. Hopkins, Cyril Poupon\
+**Brain Structure and Function** 229(8), 1943–1977, 2024
+
+**[The mesencephalic locomotor region recruits V2a reticulospinal neurons to drive forward locomotion in larval zebrafish](https://doi.org/10.1038/s41593-023-01418-0)**\
+Martin Carbo-Tano, Mathilde Lapoix, Xinyu Jia, Olivier Thouvenin, Marco Pascucci, François Auclair, Feng B. Quan, Shahad Albadri, Vernie Aguda, Younes Farouj, Elizabeth M. C. Hillman, Ruben Portugues, Filippo Del Bene, Tod R. Thiele, Réjean Dubuc, Claire Wyart\
+**Nature Neuroscience** 26(10), 1775–1790, 2023
+
+**[Exploring the emergence of morphological asymmetries around the brain's Sylvian fissure: a longitudinal study of shape variability in preterm infants](https://doi.org/10.1093/cercor/bhac533)**\
+Héloïse De Vareilles, Denis Rivière, Marco Pascucci, Zhong-Yi Sun, Clara Fischer, François Leroy, Maria-Luisa Tataranno, Manon J. Benders, Jessica Dubois, Jean-François Mangin\
+**Cerebral Cortex** 33(11), 6667–6680, 2023
+
+**[Unsupervised representation learning of cingulate cortical folding patterns](https://doi.org/10.1007/978-3-031-16431-6_8)**\
+Joël Chavas, Louise Guillon, Marco Pascucci, Benoît Dufumier, Denis Rivière, Jean-François Mangin\
+**Medical Image Computing and Computer Assisted Intervention (MICCAI 2022)**, 77–87, 2022
+
+**[AI-based mobile application to fight antibiotic resistance](https://doi.org/10.1038/s41467-021-21187-3)**\
+Marco Pascucci, Guilhem Royer, Jakub Adamek, Mai Al Asmar, David Aristizabal, Laetitia Blanche, Amine Bezzarga, Guillaume Boniface-Chang, Alex Brunner, Christian Curel, Gabriel Dulac-Arnold, Rasheed M. Fakhri, Nada Malou, Clara Nordon, Vincent Runge, Franck Samson, Ellen Sebastian, Dena Soukieh, Jean-Philippe Vert, Christophe Ambroise, Mohammed-Amin Madoui\
+**Nature Communications** 12(1), 1173, 2021
+
+**[Change-in-slope optimal partitioning algorithm in a finite-size parameter space](https://arxiv.org/abs/2012.11573)**\
+Vincent Runge, Marco Pascucci, Nicolas Deschamps de Boishebert\
+**arXiv preprint** arXiv:2012.11573, 2020
+
+**[Compressive three-dimensional super-resolution microscopy with speckle-saturated fluorescence excitation](https://www.nature.com/articles/s41467-019-09297-5.pdf)**\
+Marco Pascucci, Sivaramakrisnan Ganesan, Aditya Tripathi, Ori Katz, Valentina Emiliani, Marc Guillon\
+**Nature Communications** 10(1), 1327, 2019
+
+**[Super-resolution microscopy by saturated speckle illumination](https://theses.hal.science/tel-02573823v1)**\
+Marco Pascucci\
+**PhD thesis**, Université Paris Descartes, 2017
+
+**[Superresolution imaging of optical vortices in a speckle pattern](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.093904)**\
+Marco Pascucci, Gilles Tessier, Valentina Emiliani, Marc Guillon\
+**Physical Review Letters** 116(9), 093904, 2016
+
+**[Copper–zinc cross-modulation in prion protein binding](https://link.springer.com/article/10.1007/s00249-014-0993-6)**\
+Francesco Stellato, Velia Minicozzi, Glenn L. Millhauser, Marco Pascucci, Olivier Proux, Giancarlo C. Rossi, Ann Spevacek, Silvia Morante\
+**European Biophysics Journal** 43(12), 631–642, 2014

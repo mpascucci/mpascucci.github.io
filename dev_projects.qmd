@@ -1,0 +1,43 @@
+---
+title: "Projects"
+format:
+  html:
+    toc: true
+---
+
+## [Practice Room](https://github.com/mpascucci/practice-room) {.project}
+
+A Progressive Web App for music practice and pedagogy. Reunites a **metronome**, **tuner**, harmonic **drone** and audio **player** in one installable web app that works offline.
+
+![](https://raw.githubusercontent.com/mpascucci/practice-room/main/screenshots/player.png){.project-image}
+
+## [Antibiogram app](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.antibiogo.org/) {.project}
+
+A mobile app to fight antibiotic resistance, a project promoted by _La Fondation Médecins Sans Frontières_. I conceived the app [PoC](http://mpascucci.github.io/ASTapp-overview), its [image processing](https://github.com/mpascucci/AST-image-processing) and expert system engines. The protorype won [Google AI Impact Challenge 2019](https://www.blog.google/outreach-initiatives/google-org/ai-impact-challenge-grantees/). (see [Nature Com.](https://doi.org/10.1038/s41467-021-21187-3))
+
+![](https://mpascucci.github.io/ASTapp-overview/images/workflow/workflow_09.png){.project-image}
+
+## [Music Grid Markdown](https://github.com/mpascucci/music_grid_markdown#music-grid-markdown) {.project}
+
+Markdown for music grids: a syntax and a compiler.
+
+![](images/music-grid-markdown.jpg){.project-image}
+
+
+## [CheesePy Game](https://github.com/mpascucci/CheesePy_Game) {.project}
+
+A pedagogic video game to learn computer programming, with mice and cheese: guide a mouse through mazes by writing Python code.
+
+![](https://mpascucci.github.io/CheesePy_Game/img/cheesePy_Cover.png){.project-image}
+
+## [multipagetiff](https://github.com/mpascucci/multipagetiff) {.project}
+
+A Python module to read, write and display multi-page TIFF image stacks, with depth color coding through max-projection.
+
+![](https://github.com/mpascucci/multipagetiff/raw/master/examples/markdown/readme_demo/readme_demo_6_1.png){.project-image}
+
+## [treesource-doc](https://github.com/mpascucci/treesource-doc) {.project}
+
+Generate descriptive directory trees dynamically, ready for your project's README.
+
+![](images/treesource-doc.png){.project-image}

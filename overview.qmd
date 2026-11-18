@@ -1,0 +1,23 @@
+---
+title: "Overview"
+format:
+  html:
+    toc: true
+---
+
+## Physics Background
+My PhD project was at the same time an experimental and theoretical challenge. It involved the whole design of a new microscope (hardware and driving software), modelling complex light structures and the design of advanced image processing algorithms. If I had to summarize the adventure in a sentence I would say that “during my PhD I developed a novel microscopy technique based on randomly interfering light (apparent disorder) which allows, under certain sparsity constraints, the reconstruction a 3D object from a bi-dimensional image”. I found this idea of retrieving information from partial and chaotic data very exciting.
+
+## Supervised Students
+- Jeremy Bustamante (Undergrad Student intern, 1 semester)
+- Student's Industry internship (2025)
+- 3 Senior Prjects at AUP (2021-2023)
+- Valentin D. - Master Student (2018, 6 months internship)
+- Sivaramakrishna Ganeshan - Master Student (2017, 6 months internship)
+
+## Past Participations
+- **State of the R**, Seminar Paris(2019)
+- **CLEO Europe 2017**, Talk (2017)
+- **Focus On Mycroscopy 2017**, Poster (2017)
+- **Frisno 2017**, Paper talk (2017)
+- **Frisno 2015**, Poster (2015)

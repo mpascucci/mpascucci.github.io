@@ -1,0 +1,51 @@
+---
+title: "Marco Pascucci"
+---
+
+::: {.columns .about-hero}
+::: {.column width="70%"}
+**Associate Professor of Computer Science** John Cabot University (Rome)
+I am currently interested in software development with local AI models and AI-assisted coding.
+
+::: profile-links
+[<i class="bi bi-envelope"></i> Email](mailto:marpas.paris@gmail.com){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-mortarboard"></i> Google Scholar](https://scholar.google.fr/citations?user=JHuiyroAAAAJ){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-github"></i> GitHub](https://github.com/mpascucci){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-file-person"></i> CV](http://mpascucci.github.io/csscv){.btn .btn-outline-secondary .btn-sm}
+:::
+:::
+
+::: {.column width="30%"}
+![](images/avatar.jpg){.profile-photo fig-alt="Marco Pascucci"}
+:::
+:::
+
+## Interdisciplinary background
+
+I studied physics and obtained a PhD in optics in Paris. A life-long interest for computer science motivated my second Master's degree in that discipline.
+
+In 2018 I joined Médecins Sans Frontières in the effort of fighting antimicrobial resistance, by starting from scratch the first smartphone-based automatic system for reading disk-diffusion antibiograms. The prototype developed in one year won the [Google AI Impact Challenge 2019](https://www.blog.google/outreach-initiatives/google-org/ai-impact-challenge-grantees/).
+
+I like working in interdisciplinary environments, where I can draw on my diverse experience. Across both physics and computer science, I enjoy the rigorous frameworks of mathematical modelling and abstract reasoning.
+
+## Recent Seminars, Talks and participations
+- **AI off the Cloud: Run a Chatbot on your laptop**, Workshop (Oct 2026) John Cabot University, Roma
+- **Reboot the Earth 2025** [Hackathon](https://www.johncabot.edu/news/2025/10/fao-hackathon-2025)
+
+## Previous positions
+- **Assistant Professor of Computer Science** The American University of Paris
+- **PostDoc**, NeuroSpin, Paris - France (2020-2021)
+- **PostDoc**, LaMME, Évry - France (2018-2020)
+- **Software engineer**, [MSF Foundation](https://fondation.msf.fr/en), France (2017–present)
+- **PhD in physics**, Université Paris Descartes [Neurophotonics Laboratory](http://www.institut-vision.org/fr/wavefront-engineering-microscopy.html), France (2017)
+
+## Education
+- **MS in Computer Science**, CNAM - Paris (2016)
+- **MSc in biophysics**, University of Rome Tor Vergata (2014)
+
+## Teaching
+* 2025/2026 - [Computer Programming, Database and Web Applications, Introduction to AI, Intelligent Systems](http://mpascucci.altervista.org/teaching/)
+* 2021/2025 - [CS courses at AUP](http://mpascucci.altervista.org/teaching/index_aup.html)
+* 2017/2018 - [Introduction to probability](http://mpascucci.github.io/enseignement/proba)
+* 2018/2019 - [Introduction to the R language](http://mpascucci.github.io/enseignement/introR)
+* 2018/2019 - [Statistics](http://mpascucci.github.io/enseignement/stats)

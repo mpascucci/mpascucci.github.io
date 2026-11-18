@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+
+website:
+  title: "Marco Pascucci"
+  navbar:
+    background: "#405db6"
+    foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Research
+        menu:
+          - text: Overview
+            href: overview.qmd
+          - text: Publications
+            href: publications.qmd
+      - href: dev_projects.qmd
+        text: Dev Projects
+    right:
+      - icon: github
+        href: https://github.com/mpascucci
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
