@@ -33,7 +33,8 @@ I like working in interdisciplinary environments, where I can draw on my diverse
 - **Reboot the Earth 2025** [Hackathon](https://www.johncabot.edu/news/2025/10/fao-hackathon-2025)
 
 ## Previous positions
-- **Assistant Professor of Computer Science** The American University of Paris
+- **Program Coordinator** of Computer science, The American University of Paris (2021-2025)
+- **Assistant Professor of Computer Science** The American University of Paris (2021-2025)
 - **PostDoc**, NeuroSpin, Paris - France (2020-2021)
 - **PostDoc**, LaMME, Évry - France (2018-2020)
 - **Software engineer**, [MSF Foundation](https://fondation.msf.fr/en), France (2017–present)
@@ -44,8 +45,19 @@ I like working in interdisciplinary environments, where I can draw on my diverse
 - **MSc in biophysics**, University of Rome Tor Vergata (2014)
 
 ## Teaching
-* 2025/2026 - [Computer Programming, Database and Web Applications, Introduction to AI, Intelligent Systems](http://mpascucci.altervista.org/teaching/)
-* 2021/2025 - [CS courses at AUP](http://mpascucci.altervista.org/teaching/index_aup.html)
-* 2017/2018 - [Introduction to probability](http://mpascucci.github.io/enseignement/proba)
-* 2018/2019 - [Introduction to the R language](http://mpascucci.github.io/enseignement/introR)
-* 2018/2019 - [Statistics](http://mpascucci.github.io/enseignement/stats)
+* 2025/2026 - [John Cabot University, Rome](http://mpascucci.altervista.org/teaching/)
+    - Computer Programming concepts
+    - Database and Web Applications
+    - Introduction to AI
+    - Intelligent Systems
+* 2021/2025 [American University of Paris](http://mpascucci.altervista.org/teaching/index_aup.html)
+    - Web anthoring
+    - Computer Programming 1
+    - Computer Programming 2
+    - Database Applications
+    - Precalculus
+* 2017/2019 Université d'Evry, France
+    - [Introduction to probability](http://mpascucci.github.io/enseignement/proba)
+    - [Introduction to the R language](http://mpascucci.github.io/enseignement/introR)
+    - Introduction to Python
+    - [Statistics](http://mpascucci.github.io/enseignement/stats)
