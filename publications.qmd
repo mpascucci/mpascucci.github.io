@@ -2,6 +2,8 @@
 title: "Publications"
 ---
 
+::: pubs
+
 **[Evolutionary signatures in deep white matter architecture: A comparative study of humans and chimpanzees](https://doi.org/10.1162/imag.a.1154)**\
 Maëlig Chauvel, Ivy Uszynski, Marco Pascucci, Yann Leprince, Bastien Herlin, Denis Rivière, Jean-François Mangin, William D. Hopkins, Cyril Poupon\
 **Imaging Neuroscience**, 2026
@@ -45,3 +47,5 @@ Marco Pascucci, Gilles Tessier, Valentina Emiliani, Marc Guillon\
 **[Copper–zinc cross-modulation in prion protein binding](https://link.springer.com/article/10.1007/s00249-014-0993-6)**\
 Francesco Stellato, Velia Minicozzi, Glenn L. Millhauser, Marco Pascucci, Olivier Proux, Giancarlo C. Rossi, Ann Spevacek, Silvia Morante\
 **European Biophysics Journal** 43(12), 631–642, 2014
+
+:::
