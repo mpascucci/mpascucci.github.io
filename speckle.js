@@ -9,8 +9,9 @@
 
   const N = 90;            // number of interfering waves
   const BW = 200;          // buffer width (pixels of the simulation)
-  const LAMBDA = 4.2;      // smallest wavelength in buffer pixels -> grain size
-  const COLOR = [31, 169, 122]; // emission green
+  const LAMBDA = 4.2;      // wavelength in buffer pixels
+  const NA = 0.8;          // numerical aperture (relative): grain size ~ LAMBDA / NA
+  const COLOR = [64, 93, 182]; // accent blue #405DB6
 
   // seeded RNG so the first frame is always the same
   let seed = 20170512;
@@ -18,7 +19,7 @@
 
   const kx = new Float32Array(N), ky = new Float32Array(N);
   const phi = new Float32Array(N), drift = new Float32Array(N);
-  const K = (2 * Math.PI) / LAMBDA;
+  const K = (2 * Math.PI * NA) / LAMBDA; // aperture radius in k-space
   for (let i = 0; i < N; i++) {
     const a = rand() * 2 * Math.PI;
     const r = K * Math.sqrt(rand()); // uniform over the aperture disk

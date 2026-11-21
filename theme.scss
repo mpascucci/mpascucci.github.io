@@ -1,10 +1,10 @@
 /*-- scss:defaults --*/
 
 // Speckle tokens
-$paper:    #EDF0F3;
+$paper:    #EEF2FB;
 $ink:      #1B2232;
 $cobalt:   #2C4BA6;
-$emission: #1FA97A;
+$emission: #405DB6;
 $slate:    #5B6577;
 $rule:     #CDD3DB;
 
@@ -24,8 +24,8 @@ $font-size-root:         17px;
 $line-height-base:       1.6;
 
 $navbar-bg: $emission;
-$navbar-fg: $ink;
-$navbar-hl: $ink;
+$navbar-fg: #fff;
+$navbar-hl: #fff;
 
 $code-color: $ink;
 
@@ -79,7 +79,7 @@ a:hover { text-decoration-color: currentColor; }
 
 strong { font-weight: 600; }
 
-// Navbar in speckle green; ink text (white on this green fails contrast)
+// Navbar in the accent blue with white text
 .navbar {
   background: $emission !important;
   border-bottom: none;
@@ -90,18 +90,18 @@ strong { font-weight: 600; }
 .navbar .navbar-title {
   font-weight: 600;
   letter-spacing: -0.01em;
-  color: $ink;
+  color: #fff;
 }
 .navbar .nav-link,
 .navbar .nav-link:hover,
-.navbar .nav-link.active { color: $ink; }
+.navbar .nav-link.active { color: #fff; }
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.35em;
 }
-.navbar :focus-visible { outline-color: $ink; }
+.navbar :focus-visible { outline-color: #fff; }
 .dropdown-menu {
   background: $paper;
   border: 1px solid $rule;
