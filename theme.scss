@@ -1,0 +1,115 @@
+/*-- scss:defaults --*/
+
+// Speckle tokens
+$paper:    #EDF0F3;
+$ink:      #1B2232;
+$cobalt:   #2C4BA6;
+$emission: #1FA97A;
+$slate:    #5B6577;
+$rule:     #CDD3DB;
+
+$font-sans:  "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+$font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+
+$body-bg:    $paper;
+$body-color: $ink;
+$link-color: $cobalt;
+$primary:    $cobalt;
+
+$font-family-sans-serif: $font-serif;   // body copy is serif
+$headings-font-family:   $font-sans;
+$headings-font-weight:   600;
+$headings-color:         $ink;
+$font-size-root:         17px;
+$line-height-base:       1.6;
+
+$navbar-bg: $emission;
+$navbar-fg: $ink;
+$navbar-hl: $ink;
+
+$code-color: $ink;
+
+/*-- scss:rules --*/
+
+:root {
+  --paper: #{$paper};
+  --ink: #{$ink};
+  --cobalt: #{$cobalt};
+  --emission: #{$emission};
+  --slate: #{$slate};
+  --rule: #{$rule};
+  --sans: #{$font-sans};
+  --serif: #{$font-serif};
+}
+
+body {
+  background: $paper;
+  color: $ink;
+  font-optical-sizing: auto;
+}
+
+// Type scale (≈1.25)
+h1, .h1 { font-size: 2.44rem; letter-spacing: -0.02em; line-height: 1.1; }
+h2, .h2 {
+  font-size: 1.56rem;
+  letter-spacing: -0.012em;
+  line-height: 1.2;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+h3, .h3 { font-size: 1.25rem; margin-top: 2rem; }
+
+#title-block-header .title { margin-bottom: 1.5rem; }
+
+a {
+  color: $cobalt;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: rgba($cobalt, 0.45);
+}
+a:hover { text-decoration-color: currentColor; }
+
+:focus-visible {
+  outline: 2px solid $cobalt;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+strong { font-weight: 600; }
+
+// Navbar in speckle green; ink text (white on this green fails contrast)
+.navbar {
+  background: $emission !important;
+  border-bottom: none;
+  box-shadow: none;
+  font-family: $font-sans;
+}
+.navbar .navbar-brand,
+.navbar .navbar-title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: $ink;
+}
+.navbar .nav-link,
+.navbar .nav-link:hover,
+.navbar .nav-link.active { color: $ink; }
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+.navbar :focus-visible { outline-color: $ink; }
+.dropdown-menu {
+  background: $paper;
+  border: 1px solid $rule;
+  border-radius: 4px;
+  box-shadow: none;
+  font-family: $font-sans;
+}
+
+// Sidebar TOC
+#TOC, nav#TOC { font-family: $font-sans; }
+.sidebar nav[role="doc-toc"] ul > li > a.active { border-left-color: $cobalt; color: $cobalt; }
