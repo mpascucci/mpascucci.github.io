@@ -5,6 +5,12 @@ format:
     toc: true
 ---
 
+## [VerDrive](https://github.com/mpascucci/verdrive) {.project}
+
+A phone app that shows what **your trip costs right now**, in €/h, while you drive. It reads speed and altitude from the phone's GPS and runs a simple physics model of your vehicle to estimate the power it needs and the fuel it burns. Works offline, no server, everything stays on the phone. [Open the app](https://mpascucci.github.io/verdrive/app/).
+
+![](https://raw.githubusercontent.com/mpascucci/verdrive/main/screenshots/trip-landscape.png){.project-image}
+
 ## [Practice Room](https://github.com/mpascucci/practice-room) {.project}
 
 A Progressive Web App for music practice and pedagogy. Reunites a **metronome**, **tuner**, harmonic **drone** and audio **player** in one installable web app that works offline.
