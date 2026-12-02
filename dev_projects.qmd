@@ -5,6 +5,10 @@ format:
     toc: true
 ---
 
+## [OCRam](https://github.com/mpascucci/ocram) {.project}
+
+OCRam handles paper exams from start to finish: write the exam in Typst, print numbered copies, scan the completed exams, grade them on a computer or a tablet, and aggregate the results of several exams. Multiple choice questions are read automatically, handwritten answers are graded question by question, and local AI models can identify the students and transcribe the answers. Everything runs offline."
+
 ## [VerDrive](https://github.com/mpascucci/verdrive) {.project}
 
 A phone app that shows what **your trip costs right now**, in €/h, while you drive. It reads speed and altitude from the phone's GPS and runs a simple physics model of your vehicle to estimate the power it needs and the fuel it burns. Works offline, no server, everything stays on the phone. [Open the app](https://mpascucci.github.io/verdrive/app/).
