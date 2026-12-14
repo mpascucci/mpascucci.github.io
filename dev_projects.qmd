@@ -3,6 +3,7 @@ title: "Projects"
 format:
   html:
     toc: true
+    default-image-extension: ""
 ---
 
 ## [OCRam](https://github.com/mpascucci/ocram) {.project}
