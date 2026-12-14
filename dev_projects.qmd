@@ -9,6 +9,14 @@ format:
 
 OCRam handles paper exams from start to finish: write the exam in Typst, print numbered copies, scan the completed exams, grade them on a computer or a tablet, and aggregate the results of several exams. Multiple choice questions are read automatically, handwritten answers are graded question by question, and local AI models can identify the students and transcribe the answers. Everything runs offline."
 
+![](https://repository-images.githubusercontent.com/1433333622/b48ca50b-f40a-4aef-9b68-1ee6ecbd5a8b){.project-image}
+
+## [Learn2Learn](https://github.com/mpascucci/learn2learn) {.project}
+
+An installable, offline app that keeps track of your practice. Each activity shows a bar that fades along the **forgetting curve** and refills when you practice, so learners can see what they are forgetting, prioritize their tasks and keep a practice routine. Areas can be shared with a link, for example by a teacher preparing activities for students. [Open the app](https://mpascucci.github.io/learn2learn/app/).
+
+![](https://repository-images.githubusercontent.com/1492730273/11dbcfff-0d24-4275-b7de-090b8465f57a){.project-image}
+
 ## [VerDrive](https://github.com/mpascucci/verdrive) {.project}
 
 A phone app that shows what **your trip costs right now**, in €/h, while you drive. It reads speed and altitude from the phone's GPS and runs a simple physics model of your vehicle to estimate the power it needs and the fuel it burns. Works offline, no server, everything stays on the phone. [Open the app](https://mpascucci.github.io/verdrive/app/).
